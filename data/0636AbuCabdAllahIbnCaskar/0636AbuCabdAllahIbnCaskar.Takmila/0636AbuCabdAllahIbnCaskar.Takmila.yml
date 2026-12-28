@@ -1,10 +1,10 @@
-00#BOOK#URI######: 0639IbnKhabbaz.TawjihLumac
+00#BOOK#URI######: 0636AbuCabdAllahIbnCaskar.Takmila
 10#BOOK#GENRES###: src@keyword, src@keyword, src@keyword
-10#BOOK#TITLEA#AR: Kitāb al-Muʾallif
-10#BOOK#TITLEB#AR: Risālaŧ al-Muʾallif
+10#BOOK#TITLEA#AR: al-Takmilaŧ wa-al-itmām li-Kitāb al-Taʿrīf wa-al-iʿlām fī-mā ubhima min al-Qurʾān
+10#BOOK#TITLEB#AR: 
 20#BOOK#WROTE####: URIs from Althurayya, comma separated
 30#BOOK#WROTE##AH: YEAR-MON-DA (X+ for unknown)
-40#BOOK#RELATED##: 0392IbnJinniMawsili.LumacFiCarabiyya (COMM.sharh)
+40#BOOK#RELATED##: 0581AbuQasimSuhayli.Tacrif (CONT.takmila)
 70#BOOK#EXTID####: viaf@id, wikidata@id, src@id
 80#BOOK#EDITIONS#: permalink, permalink, permalink
 80#BOOK#LINKS####: permalink, permalink, permalink
