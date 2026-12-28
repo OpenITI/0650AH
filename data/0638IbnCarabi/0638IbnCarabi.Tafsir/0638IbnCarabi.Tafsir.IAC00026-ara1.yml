@@ -9,4 +9,4 @@
 90#VERS#COMMENT##: PV removed footnotes/references (مراجع)
     and replaced them with placeholder page numbers ("PageV00P000")
 90#VERS#DATE#####: YYYY-MM-DD
-90#VERS#ISSUES###: CLEANED_VERSION, PAGE_NUMBERS, UNKNOWN_EDITION
+90#VERS#ISSUES###: PRIMARY_VERSION, CLEANED_VERSION, PAGE_NUMBERS, UNKNOWN_EDITION
